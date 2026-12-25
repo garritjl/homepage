@@ -205,11 +205,23 @@ h1 {
     transform: rotate(107deg);
   }
 
-  #fav {
-    margin-left: 5pt;
-    margin-bottom: -1pt;
-    border-radius: 2pt;
+  /* star "periods" in U.S.A.; width + margins = the font's period width */
+  .star {
+    width: 0.2em;
+    height: auto;
+    margin: 0 0.07em;
+    vertical-align: -0.02em; /* optical nudge below the baseline */
   }
+
+  /* stars after the U and S: kerned toward the letter before them */
+  .star-u {
+    margin: 0 0.13em 0 0.01em;
+  }
+
+  .star-s {
+    margin: 0 0.11em 0 0.03em;
+  }
+
   
   #fs {
     width: 48px;
