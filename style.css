@@ -39,15 +39,15 @@ h1 {
 
 /** highlighter over ink: inside each yellow stripe the letters take a
     deeper "ink under highlighter" colour, lined up with the stripes **/
-  .green  { --ink: #64bc2a; --ink-hl: #3f8f00; }
-  .blue   { --ink: #0081ff; --ink-hl: #00704a; }
-  .orange { --ink: #EA7218; --ink-hl: #cf4800; }
-  .green:active, .blue:active, .orange:active { --ink: #ff0000; --ink-hl: #c81800; }
+  .green  { --ink: #64bc2a; --ink-hl: #1f6600; }
+  .blue   { --ink: #0081ff; --ink-hl: #005a2b; }
+  .orange { --ink: #EA7218; --ink-hl: #a82600; }
+  .green:active, .blue:active, .orange:active { --ink: #ff0000; --ink-hl: #8f0000; }
 
   .green:hover span, .green:active span,
   .blue:hover span, .blue:active span,
   .orange:hover span, .orange:active span {
-    background: repeating-linear-gradient(-45deg, var(--ink-hl) 0 6px, var(--ink) 6px 12px);
+    background: repeating-linear-gradient(-45deg, var(--ink-hl) 0 10px, var(--ink) 10px 20px);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -63,7 +63,7 @@ h1 {
   
   .green:hover {
     color: #64bc2a;
-    background: repeating-linear-gradient(-45deg, yellow 0 6px, transparent 6px 12px);
+    background: repeating-linear-gradient(-45deg, #fcf500 0 10px, transparent 10px 20px);
     text-decoration: none;
   }
   
@@ -75,7 +75,7 @@ h1 {
   
   .green:active {
     color: #ff0000;
-    background: repeating-linear-gradient(-45deg, yellow 0 6px, transparent 6px 12px);
+    background: repeating-linear-gradient(-45deg, #fcf500 0 10px, transparent 10px 20px);
     text-decoration: none;
   }
   
@@ -88,7 +88,7 @@ h1 {
   
   .blue:hover {
     color: #0081ff;
-    background: repeating-linear-gradient(-45deg, yellow 0 6px, transparent 6px 12px);
+    background: repeating-linear-gradient(-45deg, #fcf500 0 10px, transparent 10px 20px);
     text-decoration: none;
   }
   
@@ -100,7 +100,7 @@ h1 {
   
   .blue:active {
     color: #ff0000;
-    background: repeating-linear-gradient(-45deg, yellow 0 6px, transparent 6px 12px);
+    background: repeating-linear-gradient(-45deg, #fcf500 0 10px, transparent 10px 20px);
     text-decoration: none;
   }
 
@@ -113,7 +113,7 @@ h1 {
   
   .orange:hover {
     color: #EA7218;
-    background: repeating-linear-gradient(-45deg, yellow 0 6px, transparent 6px 12px);
+    background: repeating-linear-gradient(-45deg, #fcf500 0 10px, transparent 10px 20px);
     text-decoration: none;
   }
   
@@ -125,7 +125,7 @@ h1 {
   
   .orange:active {
     color: #ff0000;
-    background: repeating-linear-gradient(-45deg, yellow 0 6px, transparent 6px 12px);
+    background: repeating-linear-gradient(-45deg, #fcf500 0 10px, transparent 10px 20px);
     text-decoration: none;
   }
   
